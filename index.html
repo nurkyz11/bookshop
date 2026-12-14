@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="BookNook — discover your next favourite book.">
+<title>My Online Book Shop</title><link rel="stylesheet" href="css/style.css"><script src="js/shop-api.js" defer></script>
+</head>
+<body>
+<header class="site-header"><a class="brand" href="index.html">BOOK<span>NOOK</span></a><nav><a href="#catalog">Books</a><a href="#about">About</a><a href="register.html" class="nav-register">Create account</a></nav></header>
+<main>
+<section class="hero"><div class="hero-copy"><p class="eyebrow">A little escape, one page at a time</p><h1>Find your next<br><span>great read.</span></h1><p class="hero-text">Explore stories, adventures and ideas selected for curious readers.</p><a class="button button-primary" href="#catalog">Explore the books</a></div><div class="hero-art" aria-hidden="true"><div class="book-stack"><span>READ<br>MORE</span></div><div class="sparkle">✦</div></div></section>
+<section class="catalog section-wrap" id="catalog"><div class="section-heading"><div><p class="eyebrow">The collection</p><h2>Books to explore</h2></div><p id="catalog-status" class="muted" role="status">Loading books…</p></div><div id="product-list" class="product-grid" aria-live="polite"></div></section>
+<section class="cart-panel section-wrap" id="cart"><div><p class="eyebrow">Your reading list</p><h2>Your basket</h2><ul id="cart-items" class="cart-items"><li class="muted">Your basket is empty.</li></ul></div><div class="cart-summary"><p>Total <strong id="cart-total">$0</strong></p><button id="checkout-button" class="button button-primary" type="button">Place order</button><p id="checkout-status" class="muted" role="status">Create an account before placing an order.</p></div></section>
+<section class="about section-wrap" id="about"><p class="eyebrow">About BookNook</p><h2>Good books make room for new ideas.</h2><p>This school project demonstrates how a website, a Python server and an SQLite database work together in a small online shop.</p></section>
+</main><footer class="site-footer"><span>BOOKNOOK · My Online Book Shop</span><span>Made as a Grade 10 project</span></footer>
+</body></html>
