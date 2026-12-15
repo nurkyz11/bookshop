@@ -15,12 +15,16 @@
 | `database.sql` | Database | Creates tables and inserts six books. |
 | `shop.db` | Database | SQLite file created automatically when the server starts. |
 | `database.dbml` | Database design | Editable source for the database diagram. |
-| `images/diagram.svg` | Diagram | Editable architecture diagram; export as `diagram.png` for the teacher's required screenshot. |
-| `images/database.svg` | Diagram | Editable database diagram; export as `database.png` for the teacher's required screenshot. |
+| `images/diagram.svg` | Diagram source | Editable architecture diagram. |
+| `images/database.svg` | Diagram source | Editable database diagram. |
+| `images/diagram.png` | Diagram | PNG architecture diagram showing Frontend, Backend, Database and four data-flow arrows. |
+| `images/database.png` | Diagram | PNG database diagram showing products, users, orders and their key relationships. |
 
 ## 2. Diagram
 
-Editable architecture and database diagrams are included as `images/diagram.svg` and `images/database.svg`. The teacher's checklist specifically asks for PNG files named `images/diagram.png` and `images/database.png`; add the supplied PNG exports with those names before submitting.
+The architecture diagram is saved as `images/diagram.png`. It shows the frontend files, the Python backend and the SQLite database. The four arrows show the HTTP request, SQL query, result rows and JSON response.
+
+The database diagram is saved as `images/database.png`. It shows the three tables and how the `orders` table connects `users` and `products`. The editable source diagrams are also included as `images/diagram.svg` and `images/database.svg`.
 
 **My diagram in words:** The frontend sends an HTTP request to the Python backend. The backend runs an SQL query in SQLite. The database returns rows, and the backend sends a JSON response to the frontend.
 
